@@ -1,5 +1,11 @@
 # Welcome to the Windows Build Tools wiki!
 
+## How to use
+TBD
+
+## How it works
+TBD
+
 ## Releases
 * [GNU ARM Eclipse Windows Build Tools v2.6-201507152002](https://github.com/gnuarmeclipse/windows-build-tools/wiki/Release-v2.6-20150715) [(download)](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.6)
 * [GNU ARM Eclipse Windows Build Tools v2.4-201503242026](https://github.com/gnuarmeclipse/windows-build-tools/wiki/Release-v2.3-20150124) [(download)](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.4b)

@@ -2,7 +2,7 @@
 
 _Jan 24, 2015_
 
-Version 2.3-201501242223 is a new major release of the GNU ARM Eclipse Windows Build Tools. 
+Version 2.3-201501242223 is a new release of the GNU ARM Eclipse Windows Build Tools. 
 
 [Binary files »]()
 

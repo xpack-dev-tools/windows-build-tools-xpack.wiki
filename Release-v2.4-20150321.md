@@ -4,7 +4,7 @@ _Mar 21, 2015_
 
 Version 2.4-201503212005 is a new release of the GNU ARM Eclipse Windows Build Tools.
 
-[Binary files »]()
+[Binary files »](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.4)
 
 ## Improvements
 
@@ -28,4 +28,11 @@ The setup script was updated with code to prevent removing some registry keys wh
 
 ## Download
 
-...
+The new Windows Build Tools can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.4) page. 
+
+The available files are:
+
+```
+gnuarmeclipse-build-tools-win32-2.4-201503212005-setup.exe
+```
+

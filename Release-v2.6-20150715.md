@@ -1,4 +1,4 @@
-# GNU ARM Eclipse Windows Build Tools 2.6-201507152002 released
+# GNU ARM Eclipse Windows Build Tools v2.6-201507152002 released
 
 _Jul 15, 2015_
 

@@ -4,4 +4,4 @@ _Mar 24, 2015_
 
 Version 2.4-201503242026 is a maintenance release.
 
-Binary files »
+[Binary files »](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.4b)

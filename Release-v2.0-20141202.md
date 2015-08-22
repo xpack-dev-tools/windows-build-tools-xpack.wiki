@@ -1,6 +1,8 @@
 # Build Tools repacked as Setup
 
-For your convenience, the [Windows Build Tools](http://gnuarmeclipse.livius.net/blog/build-tools-windows/) were repacked as a Windows setup. For more information, please read the [dedicated page](http://gnuarmeclipse.livius.net/blog/build-tools-windows/).
+For your convenience, the [Windows Build Tools](http://gnuarmeclipse.livius.net/blog/build-tools-windows/) were repacked as a Windows setup. 
+
+For more information, please read the [dedicated page](http://gnuarmeclipse.livius.net/blog/build-tools-windows/).
 
 ![Build Tools setup.](images/build-tools-setup.png)
 

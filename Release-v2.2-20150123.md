@@ -4,7 +4,7 @@ _Jan 22, 2015_
 
 Version 2.2-201501232303 is a maintenance release.
 
-[Binary files »]()
+[Binary files »](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.2)
 
 ## Known problems
 

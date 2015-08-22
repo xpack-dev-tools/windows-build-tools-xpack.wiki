@@ -1,6 +1,6 @@
 # GNU ARM Eclipse Windows Build Tools v2.2-201501232303 released
 
-_Jan 22, 2015_
+_Jan 23, 2015_
 
 Version 2.2-201501232303 is a maintenance release.
 

@@ -4,7 +4,7 @@ _Jan 24, 2015_
 
 Version 2.3-201501242223 is a new release of the GNU ARM Eclipse Windows Build Tools. 
 
-[Binary files »]()
+[Binary files »](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.3)
 
 ## Improvements
 
@@ -41,4 +41,10 @@ For more details please read the [Build Tools for Windows](http://gnuarmeclipse.
 
 ## Download
 
-...
+The new Windows Build Tools can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.3) page. 
+
+The available files are:
+
+```
+gnuarmeclipse-build-tools-win32-2.3-201501242223-setup.exe
+```

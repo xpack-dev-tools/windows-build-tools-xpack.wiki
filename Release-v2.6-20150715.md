@@ -4,7 +4,7 @@ Jul 15, 2015
 
 Version v2.6-201507152002 is a new release of the GNU ARM Eclipse Windows Build Tools, adding support for Windows 64-bits.
 
-[Binary files »]()
+[Binary files »](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.6)
 
 ## Improvements
 

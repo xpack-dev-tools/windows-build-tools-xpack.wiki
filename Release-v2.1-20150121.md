@@ -1,8 +1,8 @@
-# GNU ARM Eclipse Windows Build Tools v2.1-01501221704 released
+# GNU ARM Eclipse Windows Build Tools v2.1-201501221704 released
 
 _Jan 21, 2015_
 
-Version 2.1-01501221704 is a new repack of the previous version.
+Version 2.1-201501221704 is a new repack of the previous version.
 
 [Binary files »](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.1)
 

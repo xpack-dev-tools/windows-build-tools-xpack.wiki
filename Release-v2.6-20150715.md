@@ -18,7 +18,7 @@ The main change from v2.4 is a patch that allows BusyBox to run correctly on 64-
 
 ## Download
 
-The new Windows build tools can be downloaded from the SourceForge Build Tools section.
+The new Windows Build Tools can be downloaded from the GitHub [release](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.6) page.
 
 The MD5 sums of the files are:
 

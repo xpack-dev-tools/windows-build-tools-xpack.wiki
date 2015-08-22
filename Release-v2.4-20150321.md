@@ -20,11 +20,7 @@ Please note that it is no longer required to manually update the environment PAT
 
 ## Known problems
 
-[Mar 24, 2015 update]
-
-The setup script was updated with code to prevent removing some registry keys when uninstalling an older version.
-
-**Warning:** If you installed v2.4-201503212005, preferably do not uninstall it, but install the new version over the old one. Please check if the recommended install folder includes the new date (2.4-201503242026). If it does not, add it manually.
+* the uninstall script has a problem and erroneously removes some registry keys and folders. **DO NOT run the uninstall.exe** since you might damage your system; instead, install the new version on top of it.
 
 ## Download
 

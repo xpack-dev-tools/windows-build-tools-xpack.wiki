@@ -1,7 +1,7 @@
 # Welcome to the Windows Build Tools wiki!
 
 ## How to use
-TBD
+TBD (be sure you use forward slashes)
 
 ## How it works
 TBD

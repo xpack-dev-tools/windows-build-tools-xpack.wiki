@@ -35,7 +35,7 @@ As such, the use of Windows specific backslash path separators cannot be properl
 
 All **GNU ARM Eclipse Windows Build Tools** versions are available from the GitHub [Windows Build Tools Releases](https://github.com/gnuarmeclipse/windows-build-tools/releases) page. Identify the **Latest release** entry and carefully read the release page.
 
-![The Windows Build Tools Releases page.](images/2015/github-gae-buikd-tools-releases.png)
+![The Windows Build Tools Releases page.](images/2015/github-gae-build-tools-releases.png)
 
 ## Install
 

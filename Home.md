@@ -1,7 +1,8 @@
 # Welcome to the Windows Build Tools wiki!
 
+The **GNU ARM Eclipse Windows Build Tools** is a Windows specific package, customised for the requirements of the Eclipse CDT managed build projects. It includes a recent version of **GNU make** and a recent version of **BusyBox**, which provides a convenient implementation for sh/rm/echo.
+
 ## How to use
-TBD (be sure you use forward slashes)
 * [[Overview]]
 * [[Install]]
 * [Support](https://github.com/gnuarmeclipse/windows-build-tools/issues/1)

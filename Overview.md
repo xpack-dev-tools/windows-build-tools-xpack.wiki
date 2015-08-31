@@ -3,6 +3,7 @@
 ## Contents
 1. [Overview](#overview)
 1. [Benefits](#benefits)
+1. [Forward vs. Back-slashes](forward-vs-back-slashes)
 1. [Download](#download)
 1. [Install](#install)
 1. [Updates](#updates)

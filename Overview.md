@@ -25,6 +25,11 @@ For those interested in technical details, if make does not find a **/bin/sh** i
 
 The managed build plug-in generally **auto-detects** the latest build tools version, by using the Windows registry keys or by searching several designated folders, and defaults to using it. If you need to use a different version, update the Global Tools Paths (or Workspace Tools Paths) in C/C++ → Build preferences.
 
+## Forward vs. Back-slashes
+Eclipse is a more or POSIX compliant environment, which favours the use of standard forward slashed for path separators, and all automatically generated make files use this convention. The version of the make and /bin/sh packed by **GNU ARM Eclipse Windows Build Tools** also favour POSIX standard forward slashes.
+
+As such, the use of Windows specific backslash path separators cannot be properly supported, and attempts to build manually written Windows specific make files might fail.
+
 ## Download
 
 All **GNU ARM Eclipse Windows Build Tools** versions are available from the GitHub [Windows Build Tools Releases](https://github.com/gnuarmeclipse/windows-build-tools/releases) page. Identify the **Latest release** entry and carefully read the release page.

@@ -20,7 +20,7 @@ On OS X and GNU/Linux these programs are part of the standard distributions, eit
 
 ## Mentor Sourcery CodeBench
 
-One notable exception is the **<a href="http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/editions/lite-edition/" target="_blank">Mentor Sourcery CodeBench Lite</a>** toolchain for Windows, which provides two programs, **cs-make** and **cs-rm** (the cs- prefix comes from CodeSourcery, the former name of the company that distributed the toolchain).
+One notable exception is the **[Mentor Sourcery CodeBench Lite](http://www.mentor.com/embedded-software/sourcery-tools/sourcery-codebench/editions/lite-edition/)** toolchain for Windows, which provides two programs, **cs-make** and **cs-rm** (the cs- prefix comes from CodeSourcery, the former name of the company that distributed the toolchain).
 
 Unfortunately it seems that the CodeSourcery setup is not complete, and the bin/sh is not present, so, make is using cmd.exe to run sub processes, which presents the old Windows 8191 characters command line limitation.
 
@@ -34,11 +34,11 @@ Otherwise, if you use other toolchains, like the recommended [**GNU Tools for 
 
 Run the setup with the default settings:
 
-![Windows Build Tools Setup.](images/2015/win-build-tools-setup.png)
+![Windows Build Tools Setup.](https://github.com/gnuarmeclipse/windows-build-tools/wiki/images/2015/win-build-tools-setup.png)
 
 By default this will install the programs in the `C:\Program Files\GNU ARM Eclipse\Build Tools` folder:
 
-![Default install destination.](images/2015/win-build-tools-setup-destination.png)
+![Default install destination.](https://github.com/gnuarmeclipse/windows-build-tools/wiki/images/2015/win-build-tools-setup-destination.png)
 
 ## Check version
 
@@ -58,7 +58,7 @@ There is NO WARRANTY, to the extent permitted by law.
 
 If you installed the build tools as explained above, the setup already added a key to the Windows Registry and the plug-in can read it and automatically configure the PATH.
 
-![Global Tools Path.](images/2015/win-preferences-c-build-global-tools-path.png)
+![Global Tools Path.](https://github.com/gnuarmeclipse/windows-build-tools/wiki/images/2015/win-preferences-c-build-global-tools-path.png)
 
 The above definition will make the build tools accessible to all projects in all workspaces.
 
@@ -66,7 +66,7 @@ If needed, you can define different paths per workspace (**Workspace Tools Paths
 
 To check if the paths definitions are effective, go to the project properties page and identify the **PATH** variable. Be sure the **Origin** column reads **BUILD SYSTEM**; if you manually edit it, the Origin will change and will read USER, but this is totally not recommended, since manually editing the path disables further automated updates of the path.
 
-![Environment PATH.](images/2015/win-properties-c-environment.png)
+![Environment PATH.](https://github.com/gnuarmeclipse/windows-build-tools/wiki/images/2015/win-properties-c-environment.png)
 
 ## DO NOT update the user or system path!
 

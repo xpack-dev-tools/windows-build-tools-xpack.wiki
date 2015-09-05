@@ -35,11 +35,11 @@ As such, the use of Windows specific backslash path separators cannot be properl
 
 All **GNU ARM Eclipse Windows Build Tools** versions are available from the GitHub [Windows Build Tools Releases](https://github.com/gnuarmeclipse/windows-build-tools/releases) page. Identify the **Latest release** entry and carefully read the release page.
 
-![The Windows Build Tools Releases page.](images/2015/github-gae-build-tools-releases.png)
+![The Windows Build Tools Releases page.](https://github.com/gnuarmeclipse/windows-build-tools/wiki/images/2015/github-gae-build-tools-releases.png)
 
 ## Install
 
-The details of installing the **GNU ARM Eclipse Windows Build Tools** on various platforms are presented in a dedicated [[Install]] page.
+The details of installing the **GNU ARM Eclipse Windows Build Tools** on various platforms are presented in a dedicated [Install](Install) page.
 
 Please note that **Eclipse plug-ins are not included** in these packages, and need to be installed as usual.
 
@@ -51,8 +51,8 @@ It is planned to follow further GNU make and BusyBox releases, but the update fr
 
 ## Change log
 
-The change log is available as a separate [[Change log]] page.
+The change log is available as a separate [Change log](Change-log) page.
 
 ## Build details
 
-For those interested on the procedure used to build these packages, please read the [[How to build]] page. However, the ultimate source for details are the build scripts themselves, all available from the [build-scripts Git](https://github.com/gnuarmeclipse/build-scripts/tree/master/scripts).
+For those interested on the procedure used to build these packages, please read the [How to build](How-to-build) page. However, the ultimate source for details are the build scripts themselves, all available from the [build-scripts Git](https://github.com/gnuarmeclipse/build-scripts/tree/master/scripts).
